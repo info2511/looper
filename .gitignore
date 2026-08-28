@@ -5,3 +5,4 @@ dist/
 *.test
 /looper
 /looperd
+.DS_Store
